@@ -1,9 +1,0 @@
-difference array
-
-+1 at start
--1 after end
-
-Running/cumulative/prefix sum of diff array
-tells you if the current spot is illuminated.
-
-Iterate again
